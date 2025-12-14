@@ -1,0 +1,74 @@
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, #007bff15, #00bfa615);
+    color: var(--text-color, #222);
+    font-family: 'Poppins', sans-serif;
+transition: background-color 0.5s ease;
+}
+
+.hero-logo {
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: #00bfa6;
+    font-weight: 700;
+}
+
+.subtext {
+    max-width: 650px;
+    margin-top: 0.8rem;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.button-container {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.primary-btn,
+.secondary-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.primary-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid #007bff;
+    color: #007bff;
+}
+
+.secondary-btn:hover {
+    background-color: #007bff;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.footer-text {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #666;
+}
